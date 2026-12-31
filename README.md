@@ -1,4 +1,4 @@
-# Transparent Obejcts
+# Transparent Objects
 How do background texture, blur, and training data affect segmentation of transparent objects? 
 
 See the [full project report](Final_Project_Report.pdf) <br>
@@ -14,6 +14,9 @@ Mean foreground IoU (%) across 4,428 images per test set.
 
 Mixed training improved synthetic IoU by 39.23 percentage points over the pretrained baseline while real IoU fell by 0.35 points. See the [full breakdown by shape and split](finetuned-trans4trans/results/summary.csv).
 
+![Segmentation by synthetic background](finetuned-trans4trans/figures/iou_cluster_bars.png)
+
+[Browse all 52 figures](FIGURES.md) · [Activation maps for five models](finetuned-trans4trans/figures/activation_maps_five_models.png) · [Training curves](FIGURES.md#training-curves)
 
 ## Experiments
 - The pretrained experiments examine [background texture](pretrained-trans4trans/texture.md) and [whole-image blur](pretrained-trans4trans/blur.md).
