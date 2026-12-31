@@ -17,16 +17,3 @@ Mixed training improved synthetic IoU by 39.23 percentage points over the pretra
 
 - The pretrained experiments examine [background texture](pretrained-trans4trans/texture.md) and [whole-image blur](pretrained-trans4trans/blur.md).
 - The [fine-tuning scripts](finetuned-trans4trans/scripts/) compare training sets. The [per-image scores](finetuned-trans4trans/results/test_iou.csv) and [paired blur tests](finetuned-trans4trans/results/paired_blur_tests_1e-5.csv) support further analysis.
-
-## Reanalyze saved pretrained scores
-
-From the repository root, run
-
-```sh
-python3 -m pip install numpy pandas scipy statsmodels scikit-learn matplotlib
-python3 pretrained-trans4trans/scripts/analyze.py
-```
-
-Generated analyses go under `pretrained-trans4trans/scripts/run/`.
-
-Training and fresh inference require external resources including Trans4Trans with Segmentron, PVT-Tiny weights, and the real and synthetic datasets. The original workflows use `T4T_PILOT` and `T4T_BENCH` for resource paths. Some scripts also depend on the original project's raytracer and metric_scripts modules. These resources and modules are outside this collection.
