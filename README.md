@@ -1,7 +1,8 @@
 # Transparent Obejcts
 How do background texture, blur, and training data affect segmentation of transparent objects? 
 
-See the [full project report](Final_Project_Report.pdf)
+See the [full project report](Final_Project_Report.pdf) <br>
+See the [project poster](Transparent_Object_Poster.pdf)
 
 ## Test results
 Mean foreground IoU (%) across 4,428 images per test set. 
