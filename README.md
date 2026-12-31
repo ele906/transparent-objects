@@ -1,5 +1,6 @@
 # Transparent Obejcts
-How do background texture, blur, and training data affect segmentation of transparent objects?
+How do background texture, blur, and training data affect segmentation of transparent objects? 
+
 See the [full project report](Final_Project_Report.pdf)
 
 ## Test results
